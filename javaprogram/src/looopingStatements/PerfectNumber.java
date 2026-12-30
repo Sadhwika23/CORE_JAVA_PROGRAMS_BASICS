@@ -19,8 +19,10 @@ public class PerfectNumber {
 		
 		if( number == sum) {
 			System.out.println("PrefectNumber");
-		}else{
-			System.out.println("Not A prefectNumber");
+		}else if(number > sum){
+			System.out.println("AbondentNumber");
+		}else {
+			System.out.println("deficient");
 		}
 
 	}

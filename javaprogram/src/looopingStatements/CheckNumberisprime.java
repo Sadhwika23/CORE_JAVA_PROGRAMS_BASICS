@@ -2,7 +2,7 @@ package looopingStatements;
 
 public class CheckNumberisprime {
 	public static void main(String[] args) {
-		int number = 17;
+		int number = 24;
 		int count = 0;
 		for (int i = 1; i <= number; i++) {
 			if (number % i == 0) {
